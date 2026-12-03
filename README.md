@@ -14,12 +14,12 @@ x install octoscope
 
 ## Code insight
 
-Total: **47,172** lines of code across **221** files in the top 5 languages.
+Total: **47,176** lines of code across **221** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 43,766 | 14,604 | 4,405 | 202 |
-| Html | 1,788 | 52 | 80 | 14 |
+| Html | 1,792 | 52 | 80 | 14 |
 | JavaScript | 1,156 | 376 | 105 | 2 |
 | Css | 273 | 111 | 30 | 2 |
 | Sh | 112 | 118 | 8 | 1 |
@@ -33,7 +33,7 @@ Total: **47,172** lines of code across **221** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.41.3` (2026-11-17)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-02
 - **Assets in release**: 11
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **47,172** lines of code across **221** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 178 · **Open PRs**: 0 · **Closed issues**: 89 · **Open issues**: 7 · **Commits**: 709
+- **Releases**: 60 · **Merged PRs**: 179 · **Open PRs**: 0 · **Closed issues**: 89 · **Open issues**: 7 · **Commits**: 710
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 19 | 0 | 5 | 3 | 45 |
-| last60d | 2026-10-02 | 9 | 56 | 0 | 11 | 4 | 128 |
-| 90d | 2026-09-02 | 19 | 94 | 0 | 31 | 4 | 318 |
-| last180d | 2026-06-04 | 37 | 169 | 0 | 83 | 7 | 567 |
-| 360d | 2025-12-06 | 60 | 178 | 0 | 89 | 7 | 709 |
-| last720d | 2024-12-11 | 60 | 178 | 0 | 89 | 7 | 709 |
+| 30d | 2026-11-03 | 5 | 20 | 0 | 5 | 3 | 46 |
+| last60d | 2026-10-04 | 9 | 57 | 0 | 11 | 4 | 129 |
+| 90d | 2026-09-04 | 18 | 95 | 0 | 31 | 4 | 319 |
+| last180d | 2026-06-06 | 37 | 169 | 0 | 83 | 7 | 568 |
+| 360d | 2025-12-08 | 60 | 179 | 0 | 89 | 7 | 710 |
+| last720d | 2024-12-13 | 60 | 179 | 0 | 89 | 7 | 710 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for octoscope lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:00:17Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:38:56Z._
