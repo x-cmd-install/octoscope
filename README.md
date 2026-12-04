@@ -38,22 +38,22 @@ Total: **47,176** lines of code across **221** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 76 · **Forks**: 3 · **Open issues**: 96 · **Contributors**: 3
+- **Stars**: 77 · **Forks**: 3 · **Open issues**: 98 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 179 · **Open PRs**: 0 · **Closed issues**: 89 · **Open issues**: 7 · **Commits**: 710
+- **Releases**: 60 · **Merged PRs**: 179 · **Open PRs**: 1 · **Closed issues**: 89 · **Open issues**: 9 · **Commits**: 710
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 5 | 20 | 0 | 5 | 3 | 46 |
-| last60d | 2026-10-04 | 9 | 57 | 0 | 11 | 4 | 129 |
-| 90d | 2026-09-04 | 18 | 95 | 0 | 31 | 4 | 319 |
-| last180d | 2026-06-06 | 37 | 169 | 0 | 83 | 7 | 568 |
-| 360d | 2025-12-08 | 60 | 179 | 0 | 89 | 7 | 710 |
-| last720d | 2024-12-13 | 60 | 179 | 0 | 89 | 7 | 710 |
+| 30d | 2026-11-04 | 5 | 16 | 1 | 5 | 5 | 0 |
+| last60d | 2026-10-05 | 9 | 56 | 1 | 11 | 6 | 0 |
+| 90d | 2026-09-05 | 18 | 95 | 1 | 31 | 6 | 0 |
+| last180d | 2026-06-07 | 36 | 169 | 1 | 83 | 9 | 0 |
+| 360d | 2025-12-09 | 60 | 179 | 1 | 89 | 9 | 0 |
+| last720d | 2024-12-14 | 60 | 179 | 1 | 89 | 9 | 710 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for octoscope lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:38:56Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:34:57Z._
