@@ -14,12 +14,12 @@ x install octoscope
 
 ## 代码洞察
 
-合计: **47,176** 行代码（覆盖前 5 种语言、共 **221** 个文件）。
+合计: **48,889** 行代码（覆盖前 5 种语言、共 **226** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 43,766 | 14,604 | 4,405 | 202 |
-| Html | 1,792 | 52 | 80 | 14 |
+| Go | 44,977 | 14,888 | 4,513 | 207 |
+| Html | 2,294 | 42 | 78 | 14 |
 | JavaScript | 1,156 | 376 | 105 | 2 |
 | Css | 273 | 111 | 30 | 2 |
 | Sh | 112 | 118 | 8 | 1 |
@@ -32,44 +32,44 @@ x install octoscope
 
 ## 发布
 
-- **最新版本**: `v0.41.3` (2026-11-17)
-- **最近提交**: 2026-12-02
+- **最新版本**: `v0.42.0` (2026-12-07)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 77 · **Fork**: 3 · **开放 issue**: 98 · **贡献者**: 3
+- **Star**: 78 · **Fork**: 3 · **开放 issue**: 99 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 179 · **开放 PR**: 1 · **已关闭 issue**: 89 · **开放 issue**: 9 · **提交数**: 710
+- **发布数**: 61 · **已合并 PR**: 180 · **开放 PR**: 0 · **已关闭 issue**: 91 · **开放 issue**: 8 · **提交数**: 721
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 16 | 1 | 5 | 5 | 0 |
-| last60d | 2026-10-07 | 7 | 43 | 1 | 11 | 6 | 0 |
-| 90d | 2026-09-07 | 16 | 89 | 1 | 31 | 6 | 0 |
-| last180d | 2026-06-09 | 36 | 169 | 1 | 83 | 9 | 0 |
-| 360d | 2025-12-11 | 60 | 179 | 1 | 89 | 9 | 0 |
-| last720d | 2024-12-16 | 60 | 179 | 1 | 89 | 9 | 710 |
+| 30d | 2026-11-08 | 5 | 17 | 0 | 6 | 5 | 27 |
+| last60d | 2026-10-09 | 8 | 35 | 0 | 9 | 5 | 89 |
+| 90d | 2026-09-09 | 16 | 88 | 0 | 29 | 6 | 262 |
+| last180d | 2026-06-11 | 36 | 167 | 0 | 85 | 8 | 560 |
+| 360d | 2025-12-13 | 61 | 180 | 0 | 91 | 8 | 721 |
+| last720d | 2024-12-18 | 61 | 180 | 0 | 91 | 8 | 721 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/checksums.txt) | 995 B | `other` |
-| [octoscope_0.41.3_darwin-amd64](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_darwin-amd64) | 18.4 MiB | `native/darwin/x64` |
-| [octoscope_0.41.3_darwin-arm64](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_darwin-arm64) | 17.3 MiB | `native/darwin/arm64` |
-| [octoscope_0.41.3_linux-amd64](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_linux-amd64) | 18.1 MiB | `native/linux/x64` |
-| [octoscope_0.41.3_linux-arm64](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_linux-arm64) | 16.8 MiB | `native/linux/arm64` |
-| [octoscope_0.41.3_Linux_arm64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_Linux_arm64.tar.gz) | 6.0 MiB | `native/linux/arm64` |
-| [octoscope_0.41.3_Linux_x86_64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_Linux_x86_64.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [octoscope_0.41.3_macOS_arm64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_macOS_arm64.tar.gz) | 6.2 MiB | `native/darwin/arm64` |
-| [octoscope_0.41.3_macOS_x86_64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_macOS_x86_64.tar.gz) | 6.8 MiB | `native/darwin/x64` |
-| [octoscope_0.41.3_windows-amd64.exe](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
-| [octoscope_0.41.3_Windows_x86_64.zip](https://github.com/gfazioli/octoscope/releases/download/v0.41.3/octoscope_0.41.3_Windows_x86_64.zip) | 6.7 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/checksums.txt) | 995 B | `other` |
+| [octoscope_0.42.0_darwin-amd64](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_darwin-amd64) | 18.5 MiB | `native/darwin/x64` |
+| [octoscope_0.42.0_darwin-arm64](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_darwin-arm64) | 17.3 MiB | `native/darwin/arm64` |
+| [octoscope_0.42.0_linux-amd64](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_linux-amd64) | 18.2 MiB | `native/linux/x64` |
+| [octoscope_0.42.0_linux-arm64](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_linux-arm64) | 16.9 MiB | `native/linux/arm64` |
+| [octoscope_0.42.0_Linux_arm64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_Linux_arm64.tar.gz) | 6.0 MiB | `native/linux/arm64` |
+| [octoscope_0.42.0_Linux_x86_64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_Linux_x86_64.tar.gz) | 6.6 MiB | `native/linux/x64` |
+| [octoscope_0.42.0_macOS_arm64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_macOS_arm64.tar.gz) | 6.2 MiB | `native/darwin/arm64` |
+| [octoscope_0.42.0_macOS_x86_64.tar.gz](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_macOS_x86_64.tar.gz) | 6.8 MiB | `native/darwin/x64` |
+| [octoscope_0.42.0_windows-amd64.exe](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_windows-amd64.exe) | 18.6 MiB | `native/win/x64` |
+| [octoscope_0.42.0_Windows_x86_64.zip](https://github.com/gfazioli/octoscope/releases/download/v0.42.0/octoscope_0.42.0_Windows_x86_64.zip) | 6.8 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ octoscope 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:18:10Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:08:30Z._
