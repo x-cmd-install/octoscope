@@ -48,12 +48,12 @@ Total: **49,137** lines of code across **227** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 12 | 0 | 4 | 5 | 24 |
-| last60d | 2026-10-14 | 7 | 32 | 0 | 8 | 5 | 91 |
-| 90d | 2026-09-14 | 13 | 76 | 0 | 22 | 6 | 233 |
-| last180d | 2026-06-16 | 36 | 168 | 0 | 86 | 8 | 545 |
-| 360d | 2025-12-18 | 62 | 183 | 0 | 92 | 8 | 729 |
-| last720d | 2024-12-23 | 62 | 183 | 0 | 92 | 8 | 729 |
+| 30d | 2026-11-14 | 4 | 12 | 0 | 4 | 5 | 24 |
+| last60d | 2026-10-15 | 7 | 30 | 0 | 8 | 5 | 91 |
+| 90d | 2026-09-15 | 13 | 71 | 0 | 16 | 6 | 233 |
+| last180d | 2026-06-17 | 35 | 168 | 0 | 86 | 8 | 545 |
+| 360d | 2025-12-19 | 62 | 183 | 0 | 92 | 8 | 729 |
+| last720d | 2024-12-24 | 62 | 183 | 0 | 92 | 8 | 729 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for octoscope lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:54:21Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:23:58Z._
