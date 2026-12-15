@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6311069,
       "digest": "sha256:b20db5afe0639ed4e98ef68fb7d134c82ca6dd8196df732c682b0af038f75c1e",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-13T11:17:09Z",
       "updated_at": "2026-12-13T11:17:09Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_Linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6920561,
       "digest": "sha256:ef00fff7f7158f52f69be183e1ba373a7767fff089a494ab1deb142147f8934d",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-13T11:17:08Z",
       "updated_at": "2026-12-13T11:17:09Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_Linux_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6507552,
       "digest": "sha256:5410c8839ebc60786207e9ab3207be3f5e172445df974e5975c70e39905c3d24",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-13T11:17:06Z",
       "updated_at": "2026-12-13T11:17:06Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_macOS_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7123744,
       "digest": "sha256:7ed5373094b59ddfc0a09dc24ebd24c86c309497ed6c74ef5ac00ca8553b0a4a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-13T11:17:07Z",
       "updated_at": "2026-12-13T11:17:08Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_macOS_x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19513344,
       "digest": "sha256:eab420ad4761895a0edc1e86b4fc52d9651810986466582b617a9feb67b822c6",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-13T11:17:07Z",
       "updated_at": "2026-12-13T11:17:08Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_windows-amd64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7096297,
       "digest": "sha256:26a0701f5192118482b628752330bf5b03c34f82a3c3fb91827d7ed0bb6b4715",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T11:17:06Z",
       "updated_at": "2026-12-13T11:17:07Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.42.1/octoscope_0.42.1_Windows_x86_64.zip"
