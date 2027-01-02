@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 995,
       "digest": "sha256:74a4e4ad9278bed5f1212908cfbe2c36cde1fd7b129e1581a8a1e28d30a1b90f",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-25T19:26:30Z",
       "updated_at": "2026-12-25T19:26:30Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.43.0/checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6312027,
       "digest": "sha256:6fc1a8d9920d7926a700b63a100e06ce6a47b02be22050528a7e24c820cc441d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-25T19:26:26Z",
       "updated_at": "2026-12-25T19:26:27Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.43.0/octoscope_0.43.0_Linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6922236,
       "digest": "sha256:3db7e19dacf48ae4fc986f3fc2e2d51285c5cf90404abfbb9a7c55c177265033",
-      "download_count": 19,
+      "download_count": 23,
       "created_at": "2026-12-25T19:26:28Z",
       "updated_at": "2026-12-25T19:26:38Z",
       "browser_download_url": "https://github.com/gfazioli/octoscope/releases/download/v0.43.0/octoscope_0.43.0_Linux_x86_64.tar.gz"
